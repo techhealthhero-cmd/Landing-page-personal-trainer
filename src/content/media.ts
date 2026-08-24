@@ -4,7 +4,7 @@
 export const media = {
   coach: {
     hero: "/images/coach/coach-hero.jpg",
-    about: "/images/coach/coach-about.jpg",
+    about: "/images/coach/coach-about-new.jpg",
   },
   programs: [
     "/images/programs/program-personal-training.jpg",
